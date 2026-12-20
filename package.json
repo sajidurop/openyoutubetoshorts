@@ -1,0 +1,17 @@
+{
+  "name": "openyoutubetoshorts",
+  "version": "1.0.0",
+  "description": "OpenYouTubeToShorts: Turn a long video transcript or chapters into a Shorts plan with titles and hooks. In simple words: paste chapters or transcript and get ready Shorts ideas with timestamps. Free open-source tool + Claude AI Video Editing ebook: earnwithskill.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "keywords": [
+    "youtube to shorts",
+    "long video to shorts plan",
+    "shorts ideas generator"
+  ]
+}
